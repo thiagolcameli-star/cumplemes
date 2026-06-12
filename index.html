@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Feliz Cumplemes ❤️</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #ffe6f0;
+            text-align: center;
+            padding: 40px;
+        }
+
+        h1 {
+            color: #ff4081;
+        }
+
+        .caja {
+            background: white;
+            max-width: 600px;
+            margin: auto;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.1);
+        }
+
+        button {
+            padding: 12px 25px;
+            border: none;
+            border-radius: 10px;
+            background: #ff4081;
+            color: white;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        #mensaje {
+            margin-top: 20px;
+            display: none;
+            font-size: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="caja">
+    <h1>Feliz Cumplemes ❤️</h1>
+
+<div>
+    <img src="foto1.jpg" width="180" style="border-radius:15px;">
+    <img src="foto2.jpg" width="180" style="border-radius:15px;">
+</div>
+
+<br>
+    <p>
+        Hola amor.<br><br>
+
+        Pensé en hacer algo distinto para este cumplemes,
+        así que te hice esta mini página para recordarte
+        que te amo muchísimo y que sos la mejor parte de mis días.
+    </p>
+
+    <button onclick="mostrarMensaje()">
+        No tocar 🚫
+    </button>
+
+    <div id="mensaje">
+        😘 Te amo muchísimo.<br>
+        Y sí... estaba mirando Corea vs Chequia mientras hacía esto.
+    </div>
+</div>
+
+<script>
+function mostrarMensaje() {
+    document.getElementById("mensaje").style.display = "block";
+}
+</script>
+
+</body>
+</html>
